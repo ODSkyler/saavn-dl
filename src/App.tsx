@@ -251,7 +251,7 @@ export default function App() {
             </h1>
           </div>
           <p className="text-[13px] text-white/60 font-body">
-            Download songs &amp; albums from JioSaavn · up to <span className="text-cyan font-mono">320 kbps</span>
+            Not for <span className="text-cyan font-mono">Audiophiles</span>
           </p>
         </motion.div>
 
