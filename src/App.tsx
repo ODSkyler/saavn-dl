@@ -13,8 +13,8 @@ import { searchAlbums, fetchAlbumDetail } from './utils/album';
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 
-const SONG_API = 'https://rthmx.vercel.app';
-  // Defalut API (rthmx.vercel.app). Replace with your jiosaavn-api instance.
+const SONG_API = 'https://1280-nine.vercel.app';
+  // Defalut API (1280-nine.vercel.app). Replace with your jiosaavn-api instance.
   // Visit https://github.com/ODSkyler/jiosaavn-api for more information.
 
 // ─── Search tab ───────────────────────────────────────────────────────────────

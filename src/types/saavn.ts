@@ -188,7 +188,7 @@ export function imageProxyUrl(url: string): string {
 
   const directUrl = url.replace(/^http:\/\//i, 'https://');
 
-  return `https://rthmx.vercel.app/api/media?url=${encodeURIComponent(directUrl)}`;
+  return `https://1280-nine.vercel.app/api/media?url=${encodeURIComponent(directUrl)}`;
 }
 
 export function isSaavnAlbumUrl(value: string): boolean {
